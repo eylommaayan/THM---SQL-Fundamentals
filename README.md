@@ -45,9 +45,15 @@
 לפני שמטפלים בנתונים, צריך ליצור את המבנה:
 
 * `CREATE DATABASE db_name;` – יצירת מסד נתונים חדש.
+* <img width="472" height="361" alt="image" src="https://github.com/user-attachments/assets/0738e1c8-79d5-4b91-95a2-23d6871bb26f" />
+
 * `SHOW DATABASES;` – הצגת כל מסדי הנתונים הקיימים.
+* <img width="593" height="327" alt="image" src="https://github.com/user-attachments/assets/46b0f585-d71a-4af8-a13b-a1afaba04cc8" />
+
 * `USE db_name;` – בחירת מסד הנתונים שעליו נרצה לעבוד.
 * `CREATE TABLE table_name (...);` – יצירת טבלה חדשה עם הגדרת עמודות וסוגי נתונים (INT, VARCHAR, DATE).
+* <img width="589" height="213" alt="image" src="https://github.com/user-attachments/assets/a8afa534-01a7-487e-be58-0449d45d9d4d" />
+
 * `DESCRIBE table_name;` – הצגת המבנה של הטבלה (עמודות וסוגי נתונים).
 * `DROP TABLE table_name;` – מחיקת טבלה לצמיתות.
 
