@@ -63,6 +63,7 @@ INSERT INTO books (name, date) VALUES ("Android Security", "2014-10-14");
 
 ```
 
+<img width="665" height="563" alt="image" src="https://github.com/user-attachments/assets/02fdc13a-5d31-40aa-bd48-a95ab7a36178" />
 
 2. **R (Read) - פקודת `SELECT`:** שליפת נתונים מהטבלה.
 ```sql
